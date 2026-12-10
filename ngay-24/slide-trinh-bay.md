@@ -12,6 +12,8 @@ Chỉ mở rộng khi doanh thu bình quân vượt 3,714 triệu đồng/văn p
 
 Số của kịch bản cơ sở, trừ dòng ghi "xấu". Giữ nguyên chữ ở cột "Con số" để script đối chiếu được.
 
+Chi phí gọi AI khoảng 254 đồng/hóa đơn, nhỉnh hơn chi phí người kiểm tra 250 đồng/hóa đơn. Hai khoản gần bằng nhau, nên không thể chỉ nhìn giá token khi định giá.
+
 | Con số | Giá trị | Ở đâu trong file |
 |---|---|---|
 | Chi phí mỗi việc | 704,37 đồng | Sheet 1, B24 |
