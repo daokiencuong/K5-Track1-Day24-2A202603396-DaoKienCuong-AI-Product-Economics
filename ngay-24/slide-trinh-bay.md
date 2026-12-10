@@ -4,9 +4,9 @@ Tự viết bằng lời của bạn, kể cả khi nhóm chiếu chung một b�
 
 ## Slide 1 · Kết luận
 
-Thử nghiệm nhỏ SổSạch với 12 văn phòng trong 3 tháng, giá 1,99 triệu đồng/tháng gồm 1.000 hóa đơn và 2.200 đồng cho mỗi hóa đơn vượt hạn mức, vì cơ sở NPV dương 935 triệu nhưng kịch bản xấu hết tiền ở tháng 7.
+Nhóm em đề xuất thử nghiệm SổSạch với 12 văn phòng trong 3 tháng, giá 1,99 triệu đồng/tháng gồm 1.000 hóa đơn, vì NPV cơ sở dương 935 triệu nhưng kịch bản xấu hết tiền ở tháng 7. Hóa đơn vượt mức tính thêm 2.200 đồng. Chỉ mở rộng nếu doanh thu bình quân đạt ít nhất 3,714 triệu đồng/văn phòng/tháng và tỷ lệ rời bỏ không quá 3%/tháng.
 
-Chỉ mở rộng khi doanh thu bình quân vượt 3,714 triệu đồng/văn phòng/tháng và có số đo về tỷ lệ rời bỏ. Văn phòng lớn trả 8,59 triệu/tháng, cao hơn lương một nhân viên nhập liệu giả định; cần hỏi khách liệu khối lượng 4.000 hóa đơn có thay được hơn một người.
+Văn phòng lớn trả 8,59 triệu đồng/tháng, cao hơn lương của một nhân viên nhập liệu. Trước khi chốt gói này, cần hỏi khách xem 4.000 hóa đơn có thực sự giúp họ tiết kiệm hơn một nhân viên hay không.
 
 ## Slide 2 · Bằng chứng
 
@@ -28,9 +28,9 @@ Chi phí gọi AI khoảng 254 đồng/hóa đơn, nhỉnh hơn chi phí ngườ
 
 ## Slide 3 · Rủi ro
 
-Doanh thu bình quân giảm 20% làm NPV giảm 2.901 triệu đồng xuống âm 1.965 triệu. Chỉ 30% khách dùng nhiều đóng góp 64,9% doanh thu; nếu họ bỏ đi và được thay bằng khách thường, NPV còn âm 3.827 triệu. Kế toán và trưởng kinh doanh đối chiếu doanh thu từng văn phòng hằng tuần.
+Biến nguy hiểm nhất là doanh thu bình quân giảm. Nếu doanh thu giảm 20%, NPV giảm 2.901 triệu đồng, xuống âm 1.965 triệu. Khách dùng nhiều chỉ chiếm 30% số khách nhưng tạo 64,9% doanh thu; nếu họ rời đi, NPV còn âm 3.827 triệu. Trưởng kinh doanh theo dõi doanh thu và khách rời bỏ hằng tuần; kế toán so chi phí AI 254 đồng với chi phí người kiểm tra 250 đồng mỗi hóa đơn.
 
-NẾU doanh thu bình quân dưới 3,714 triệu đồng/văn phòng/tháng TRONG 2 tháng liên tiếp trên ít nhất 12 văn phòng, THÌ dừng mở rộng và thiết kế lại gói giá trong 2 tuần. KHÔNG THÌ không giảm phí vượt hạn mức dưới giá sàn 2.113 đồng/hóa đơn.
+Nếu doanh thu bình quân dưới 3,714 triệu đồng/văn phòng/tháng trong hai tháng liên tiếp trên ít nhất 12 văn phòng, nhóm sẽ dừng mở rộng và dành hai tuần thiết kế lại giá. Trong thời gian đó, không hạ phí vượt hạn mức xuống dưới giá sàn 2.113 đồng/hóa đơn.
 
 ## Link slide của nhóm (nếu có)
 
